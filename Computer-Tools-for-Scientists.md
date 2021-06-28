@@ -11,7 +11,10 @@ Though large data sets typically require analysis through alternative computer t
 * When a data set includes "date" and "time" in two different columns, these can be combined by adding them together in a new cell
 * Excel can be used for conversions (e.g. ft to meters) by typing =convert into the cell and selecting the relevant units
 * The Filter button can be used to show you only the data that you want to see
-* The solver tool is a useful add in
+* The solver tool is a useful add in (can be found by searching in Windows and under tools - add-ins on a Mac)
+* By highlighting your data and using the PivotTable function, you can take a quick first look at your data (e.g. max, min, average, etc.) 
+* Cell style is important - Excel will often default to "general" but some data like dates will need to be changed
+* The most useful plot type for large data sets is a scatter plot 
 
 
 
